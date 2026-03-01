@@ -6,7 +6,7 @@
 set -e
 
 # ---------- 默认配置 ----------
-HYSTERIA_VERSION="v2.6.5"
+HYSTERIA_VERSION="v2.7.1"
 DEFAULT_PORT=22222         # 自适应端口
 AUTH_PASSWORD="AOxue.1314"   # 建议修改为复杂密码
 CERT_FILE="cert.pem"
@@ -89,11 +89,11 @@ auth:
   type: "password"
   password: "${AUTH_PASSWORD}"
 bandwidth:
-  up: "200mbps"
+  up: "100mbps"
   down: "200mbps"
 quic:
-  max_idle_timeout: "10s"
-  max_concurrent_streams: 4
+  max_idle_timeout: "20s"
+  max_concurrent_streams: 10
   initial_stream_receive_window: 65536
   max_stream_receive_window: 131072
   initial_conn_receive_window: 131072
